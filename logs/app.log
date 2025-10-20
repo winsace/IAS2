@@ -1,0 +1,14 @@
+2025-10-20T07:34:08.015Z INFO: MotorPH OneSuite running at http://localhost:5000
+2025-10-20T07:34:12.580Z INFO: GET / - ::1
+2025-10-20T07:34:12.772Z INFO: GET /index.js - ::1
+2025-10-20T07:34:13.793Z INFO: GET /favicon.ico - ::1
+2025-10-20T07:35:32.766Z INFO: MotorPH OneSuite running at http://localhost:3000
+2025-10-20T07:44:40.767Z INFO: MotorPH OneSuite running at http://localhost:3000
+2025-10-20T07:45:15.545Z INFO: GET /health - ::1
+2025-10-20T07:51:43.477Z INFO: MotorPH OneSuite running at http://localhost:3000
+2025-10-20T07:51:48.497Z INFO: GET /api/auth/register - ::1
+2025-10-20T07:51:52.344Z INFO: GET /api/auth/register - ::1
+2025-10-20T07:52:01.950Z INFO: GET /health - ::1
+2025-10-20T07:54:32.889Z INFO: POST /api/auth/register - ::1
+2025-10-20T07:55:24.459Z INFO: MotorPH OneSuite running at http://localhost:3000
+2025-10-20T07:55:29.872Z INFO: POST /api/auth/register - ::1
